@@ -9,10 +9,10 @@
     <name>DataScience Tutorials</name>
   </author>
   <entry>
-    <title>A first post</title>
+    <title>Уроки по Data Science и анализу данных</title>
     <link href="https://dstutorials.github.io/a-first-post/"/>
     <id>https://dstutorials.github.io/a-first-post/</id>
     <updated>2026-11-30T23:25:07+05:00</updated>
-    <summary>Первый да Просто попробовать залью</summary>
+    <summary>Может быть, не самого высокого уровня и качества. Постараюсь какое-то время выкладывать то, как я разбираюсь с библиотеками Clojure для обработки и анализа данных, а также машинного обучения.</summary>
   </entry>
 </feed>
