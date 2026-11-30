@@ -1,0 +1,1 @@
+{:page {:kind :post, :folder "a-first-post"}, :text {:title "A first post", :blocks [{:kind :text, :content ["Первый да Просто попробовать залью"]}], :summary "Первый да Просто попробовать залью", :date "2026-11-30T23:25:07+05:00", :folder "a-first-post"}}

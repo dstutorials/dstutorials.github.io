@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+  <title>DataScience Tutorials</title>
+  <id>https://dstutorials.github.io/</id>
+  <link href="https://dstutorials.github.io/"/>
+  <link rel="self" href="https://dstutorials.github.io/feed.xml"/>
+  <updated>2026-11-30T23:25:07+05:00</updated>
+  <author>
+    <name>DataScience Tutorials</name>
+  </author>
+  <entry>
+    <title>A first post</title>
+    <link href="https://dstutorials.github.io/a-first-post/"/>
+    <id>https://dstutorials.github.io/a-first-post/</id>
+    <updated>2026-11-30T23:25:07+05:00</updated>
+    <summary>Первый да Просто попробовать залью</summary>
+  </entry>
+</feed>
